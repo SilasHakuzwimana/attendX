@@ -1,6 +1,3 @@
-# Complete README.md for AttendX Project
-
-```markdown
 # 📱 AttendX - Smart Hybrid Attendance Management System
 
 [![Node.js Version](https://img.shields.io/badge/node-%3E%3D20.0-brightgreen)](https://nodejs.org)
@@ -20,7 +17,7 @@ AttendX is a **production-ready, enterprise-grade attendance management system**
 
 Traditional attendance systems are inefficient, prone to fraud, and exclude students without smartphones. AttendX solves this by:
 
-- ✅ **Eliminating纸质 attendance sheets** - Digital, real-time tracking
+- ✅ **Eliminating paper attendance sheets** - Digital, real-time tracking
 - ✅ **Preventing proxy attendance** - GPS geofencing + device fingerprinting
 - ✅ **Supporting all students** - Smartphone app + SMS for basic phones
 - ✅ **Providing instant insights** - Live dashboards and analytics
@@ -528,5 +525,3 @@ We use GitHub issues to track public bugs. Report a bug by [opening a new issue]
 ## License
 
 By contributing, you agree that your contributions will be licensed under its MIT License.
-```
-
